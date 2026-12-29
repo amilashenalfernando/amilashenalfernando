@@ -6,12 +6,18 @@
 [![Repositories](https://img.shields.io/badge/Repositories-181717?style=flat&logo=github&logoColor=white)](https://github.com/amilashenalfernando?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-C24131?style=flat&logo=gmail&logoColor=white)](mailto:amilafernando2004@gmail.com)
 
-My focus is **cloud computing and applied machine learning**. I’ve built serverless APIs with Azure Functions and used Sentence-BERT to match CVs with job descriptions by meaning, even when the wording differs. I’m particularly interested in **cloud security** and how access controls can protect the data that machine learning systems use.
+I focus on **cloud architecture and machine learning systems**. I’m particularly interested in how to serve AI models at scale while keeping inference latency predictable, controlling compute costs and protecting sensitive data.
+
+### Technical focus
+
+- **Cloud infrastructure** — Container orchestration, event-driven architectures and autoscaling for workloads with unpredictable demand.
+- **AI & ML engineering** — Model evaluation, batch and real-time inference, and monitoring for data drift and performance degradation.
+- **Cloud security** — Workload identity, least-privilege access and isolation of sensitive data across training and inference environments.
 
 ### 💻 Selected projects
 
 **[AI-Powered Career Intelligence System](https://github.com/amilashenalfernando/AI-Powered-Career-Intelligence-System-)**  
-I built the [matching module](https://github.com/amilashenalfernando/AI-Powered-Career-Intelligence-System-/blob/main/SemanticMatcher.py) for our team’s project. It uses Sentence-BERT and cosine distance to rank job descriptions and return the five closest matches to a CV.
+I built the [matching module](https://github.com/amilashenalfernando/AI-Powered-Career-Intelligence-System-/blob/main/SemanticMatcher.py) for our team’s project. It ranks job descriptions by semantic similarity and returns the five closest matches to a CV.
 
 **[SpendSmart](https://github.com/amilashenalfernando/SpendSmart---Money-Management-System)**  
 I built a [reporting dashboard](https://github.com/amilashenalfernando/SpendSmart---Money-Management-System/blob/main/src/app/%28dashboard%29/reports/page.tsx) that lets users compare six months of income and expenses, explore spending by category and download monthly PDF reports.
@@ -24,7 +30,7 @@ I turned feedback from 54 survey respondents into requirements for collection sc
 | Area | Tools and techniques |
 | --- | --- |
 | **Cloud & containers** | Amazon S3, Azure Functions, Docker, Kubernetes |
-| **AI & machine learning** | Python, pandas, scikit-learn, Sentence-BERT, semantic search |
+| **AI & machine learning** | Python, pandas, scikit-learn, supervised learning, semantic search |
 | **Data analytics** | SQL, PostgreSQL, MySQL, Power BI, Excel |
 | **UI/UX design** | Figma, Adobe Photoshop, interface layouts, visual hierarchy |
 

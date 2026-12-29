@@ -1,18 +1,12 @@
 # Hi, I’m Amila Fernando 👋
 
-**Software Engineering Undergraduate · Cloud Computing & AI/ML**
+**Software Engineering Undergraduate at Sri Lanka Technology Campus (SLTC)**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/amilashenalfernando/)
 [![Repositories](https://img.shields.io/badge/Repositories-181717?style=flat&logo=github&logoColor=white)](https://github.com/amilashenalfernando?tab=repositories)
 [![Email](https://img.shields.io/badge/Email-C24131?style=flat&logo=gmail&logoColor=white)](mailto:amilafernando2004@gmail.com)
 
-I’m a third-year student at **Sri Lanka Technology Campus (SLTC)** looking for a **six-month IT internship**, with a particular interest in cloud computing and machine learning. I use Python and SQL to analyse data and Figma to design clear, practical dashboards.
-
-### ☁️ What I’m learning
-
-- **Cloud computing** — I’ve worked with Amazon S3 for file storage and Azure Functions for serverless APIs. I practise running containers locally with Docker and Kubernetes.
-- **AI & machine learning** — I’m exploring how to match text by meaning, even when a CV and a job description use different words.
-- **Cybersecurity** — I’m interested in cloud access control and how to limit who can read or change stored data.
+My focus is **cloud computing and applied machine learning**. I’ve built serverless APIs with Azure Functions and used Sentence-BERT to match CVs with job descriptions by meaning, even when the wording differs. I’m particularly interested in **cloud security** and how access controls can protect the data that machine learning systems use.
 
 ### 💻 Selected projects
 

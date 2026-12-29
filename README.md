@@ -1,45 +1,68 @@
-<h1 align="center">Hi, I'm Amila Fernando 👨‍💻 📸</h1>
-<h3 align="center">Crafting user-centric designs and building real-time solutions.</h3>
+# Hi, I'm Amila Fernando 👋
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=amilashenalfernando&label=Profile%20views&color=00ADB5&style=flat" alt="amilashenalfernando" />
-</p>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat)](https://www.linkedin.com/in/amilashenalfernando/)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/amilashenalfernando)
+[![Portfolio](https://img.shields.io/badge/Portfolio-087F82?style=flat)](https://amila-fernando-portfolio-o2zz.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-C24131?style=flat&logo=gmail&logoColor=white)](mailto:amilafernando2004@gmail.com)
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=F78166&center=true&vCenter=true&multiline=true&width=900&lines=Full+Stack+Developer;UI%2FUX+Engineer;Photographer" alt="Typing SVG" />
-</p>
+**Software Engineering Undergraduate at SLTC · Full-Stack Development · Data & AI · Cloud Computing**
 
----
+I'm a third-year Software Engineering student at **Sri Lanka Technology Campus (SLTC)**. I build web applications and use machine learning to help people find relevant information. My background in photography and graphic design shapes how I approach interfaces, especially how I use spacing, colour and contrast to make charts easier to read.
 
-- 🔭 I’m currently working on **a personal portfolio using React and Flask**
-- 📫 Reach me via: [amilafernando2004@gmail.com](mailto:amilafernando2004@gmail.com)
-- 🌐 GitHub Profile: [@amilashenalfernando](https://github.com/amilashenalfernando)
-- ⚡ **Fun fact**: I love turning complex problems into minimalist, modern designs.
+### 🔭 Primary Focus Areas
 
----
+- **Software engineering** — Building web interfaces, APIs and real-time features with TypeScript and Python.
+- **Data & machine learning** — Exploring semantic search, analysing data with SQL and visualising trends.
+- **Cloud computing** — Learning how to store data in the cloud, run serverless functions and deploy containers.
 
-### Connect with me:
+### 🚀 Featured Projects
 
-<p align="left">
-  <a href="mailto:amilafernando2004@gmail.com" target="_blank">
-    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" height="30" width="40" alt="Gmail" />
-  </a>
-</p>
+#### Data & Machine Learning
 
----
+**[AI-Powered Career Intelligence System](https://github.com/amilashenalfernando/AI-Powered-Career-Intelligence-System-)** · [Matching module](https://github.com/amilashenalfernando/AI-Powered-Career-Intelligence-System-/blob/main/SemanticMatcher.py)  
+For this team project, I built the module that compares a CV with job descriptions. It uses Sentence-BERT to represent the text and returns the five closest matches by cosine distance.  
+`Python` `pandas` `Sentence-BERT` `scikit-learn`
 
-### Languages & Tools
+**[SpendSmart](https://github.com/amilashenalfernando/SpendSmart---Money-Management-System)** · [Reporting dashboard](https://github.com/amilashenalfernando/SpendSmart---Money-Management-System/blob/main/src/app/%28dashboard%29/reports/page.tsx)  
+I built a personal finance dashboard that lets users compare six months of income and expenses, explore spending by category and download monthly PDF reports.  
+`Next.js` `TypeScript` `PostgreSQL` `Prisma` `Recharts`
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=html,css,js,react,python,flask,nodejs,mongodb,figma,pr,git,github,vscode" />
-</p>
+#### Web Applications & Real-Time Systems
 
----
+**[Real-Time Chat Room](https://github.com/amilashenalfernando/Real-Time-Chat-Room-Application)** · [WebSocket server](https://github.com/amilashenalfernando/Real-Time-Chat-Room-Application/blob/main/server.py)  
+Users can join multiple rooms from a browser or terminal. The server shows who's online and sends the last 50 messages when someone joins a room.  
+`Python` `asyncio` `WebSockets` `JavaScript`
 
-### GitHub Trophies
+**[EcoTrack](https://github.com/amilashenalfernando/dev_amila_EcoTrack)** · Smart waste management  
+Our team built a portal for residents and waste collection teams. I turned feedback from 54 survey respondents into requirements for collection schedules, route updates and missed pickup reports.  
+`React` `TypeScript` `Firebase`
 
-<p align="left">
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=amilashenalfernando&theme=radical&column=4&margin-w=15&margin-h=15" alt="Amila's Trophies" />
-  </a>
-</p>
+### 🛠️ Tech Stack & Tools
+
+| Area | Technologies |
+| --- | --- |
+| **Languages** | Python, TypeScript, JavaScript, Java, SQL |
+| **Web development** | React, Next.js, Flask, Node.js, HTML, CSS, Tailwind CSS |
+| **Data & AI** | pandas, scikit-learn, Sentence-BERT, Power BI, Excel |
+| **Databases** | PostgreSQL, MySQL, Firebase Firestore |
+| **Cloud & containers** | Amazon S3, Azure Functions, Docker, Kubernetes |
+| **Development & design** | Git, GitHub, VS Code, Figma, Adobe Photoshop |
+
+### 📜 Courses & Guided Projects
+
+- [Supervised Machine Learning: Regression and Classification](https://www.coursera.org/account/accomplishments/verify/S8GI6MYMG0NF) — DeepLearning.AI and Stanford Online
+- [AWS S3 Basics](https://www.coursera.org/account/accomplishments/verify/PA3DQLMFIMWK) — Coursera guided project
+- [Azure: Create a REST API Using NodeJS Serverless Functions](https://www.coursera.org/account/accomplishments/verify/I9K54L0AFW35) — Coursera guided project
+- [Foundations of User Experience (UX) Design](https://www.coursera.org/account/accomplishments/verify/F2ALQA8QKOWH) — Google
+
+### 📸 Community & Leadership
+
+- **Head of the Photography Committee, SLTC Media Unit (2026/2027)** — I covered more than 100 campus events as a member before being selected to lead the committee.
+- **Assistant Webmaster, IEEE Student Branch of SLTC** — I help maintain the website and publish event updates.
+- **Graphic Design, IEEE Computer Society of SLTC** — I coordinate design work across student projects.
+
+### 📬 Get in Touch
+
+I'm looking for a **six-month internship** in software engineering, data and AI, or cloud computing. I also enjoy working with teams on project planning and UI design.
+
+[LinkedIn](https://www.linkedin.com/in/amilashenalfernando/) · [Portfolio](https://amila-fernando-portfolio-o2zz.vercel.app/) · [amilafernando2004@gmail.com](mailto:amilafernando2004@gmail.com)
